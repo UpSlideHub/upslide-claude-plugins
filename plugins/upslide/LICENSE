@@ -1,16 +1,35 @@
 Copyright (c) 2026 UpSlide. All rights reserved.
 
-This plugin and its contents (skills, configuration and documentation) are
-proprietary to UpSlide and are provided solely for use with UpSlide products
-by UpSlide customers holding a valid subscription.
+This license applies to the UpSlide plugin, including its skills,
+configuration, and documentation (the "Plugin").
+The Plugin is proprietary to UpSlide. Public access to the repository does
+not, by itself, grant any additional rights under this license.
 
-UpSlide grants UpSlide customers a limited, non-exclusive, non-transferable
-right to install and use this plugin with UpSlide products, and grants
-Anthropic the right to host, review and distribute it through the Claude
-plugin directory.
+CUSTOMER USE AND DEPLOYMENT
 
-You may not copy, modify, distribute, sublicense or reuse any part of this
-plugin, in whole or in part, for any other purpose without UpSlide's prior
-written permission.
+UpSlide grants each customer with a valid UpSlide subscription a limited,
+non-exclusive, non-transferable right to install and use the Plugin solely
+with UpSlide products.
+The customer may make the copies reasonably necessary to deploy the Plugin
+within its organization and make it available to users authorized under that
+subscription.
+Those users may install and use the Plugin for the same purpose.
+These rights last only while the applicable subscription is valid.
 
-THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+CLAUDE PLUGIN REPOSITORY
+
+UpSlide grants Anthropic a non-exclusive right to reproduce, host, review,
+test, and distribute the Plugin and its updates as necessary to operate the
+Claude plugin directory.
+Anthropic does not need an UpSlide subscription to exercise these rights.
+This permission does not grant recipients access to UpSlide products or
+services.
+
+RESTRICTIONS
+
+Except as expressly permitted above, by applicable law, or by UpSlide's prior
+written permission, you may not copy, modify, redistribute, sublicense, or
+reuse the Plugin or any part of it.
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE PLUGIN IS PROVIDED "AS IS",
+WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
