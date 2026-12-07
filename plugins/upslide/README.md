@@ -14,7 +14,7 @@ from your UpSlide libraries, add logos, build sections and agendas, and create o
   - `/table-of-content`: add sections, subsections or an agenda slide, and refresh them.
   - `/create-excel-links`: send a chart, range or table from Excel to PowerPoint as an UpSlide link.
   - `/update-excel-links`: refresh UpSlide Excel links on a shape, slides or the whole deck.
-  - `/read-link-metadata`: show the source, sheet, range and last update of UpSlide links.
+  - `/read-link-metadata`: show the source file, sheet, author and last update of UpSlide links.
   - `/go-to-source`: open the Excel source of an UpSlide link.
 
 ## Requirements
@@ -34,8 +34,11 @@ from your UpSlide libraries, add logos, build sections and agendas, and create o
 ## Data
 
 The skills send your requests, and the content needed to carry them out, only to the UpSlide connector
-(`https://api.upslide.com/mcp`), which acts through the UpSlide add-in on your machine. The plugin
-does not call any other service.
+(`https://api.upslide.com/mcp`), which acts through the UpSlide add-in on your machine.
+
+One exception: to find a company's logo, `/insert-logos` may ask Claude to search the web for the
+company's website domain (for example `airbus.com`). That search uses Claude's own web search; it
+sends only the company name. The plugin does not call any other service.
 
 ## Support
 
