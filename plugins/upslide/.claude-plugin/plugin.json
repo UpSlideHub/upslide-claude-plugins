@@ -6,6 +6,7 @@
     "name": "UpSlide"
   },
   "homepage": "https://www.upslide.com",
+  "privacyPolicyUrl": "https://upslide.com/userinformation/",
   "repository": "https://github.com/UpSlideHub/upslide-claude-plugins",
   "keywords": ["upslide", "powerpoint", "excel", "mcp"]
 }
